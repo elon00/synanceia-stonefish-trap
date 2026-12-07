@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms synanceia_stonefish_trap_reentrancy_blocked
+#print axioms synanceia_stonefish_trap_underpaid_rejected
+#print axioms synanceia_stonefish_trap_zero_owner_rejected
+#print axioms synanceia_stonefish_trap_mint_preserves_cap
+#print axioms synanceia_stonefish_trap_mint_conserves_supply_diff
+end LeanVerify
